@@ -1,0 +1,13 @@
+{
+  "background_color": "#24846d",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "MOBILEIC",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "ICSTORAGEGB",
+  "start_url": "/",
+  "theme_color": "#9dff52",
+  "id": "https://yunusahhehr-afk.github.io/mobile-ic/",
+  "description": "\"This application helps you identify storage capacity simply by entering the code printed on the IC. You can quickly and easily determine whether the storage is 32GB, 64GB, 128GB, or 512GB.\""
+}
